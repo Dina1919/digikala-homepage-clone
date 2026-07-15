@@ -1,0 +1,71 @@
+header > .menuPart2 > .menuSelf{
+    width: 60vw;
+}
+main > .container > .offers > .item{
+    width: 260px;
+    height: 195px;
+}
+
+/*-------------------------------------offer2---------------------------------------*/
+
+main > .offer2 > .images {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+main > .offer2 > .images > .img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+main > .offer2 > .images > .img > a {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: flex;
+    flex-flow: row nowrap;
+    border-radius: 16px;
+}
+
+main > .box > .digiPlus > .left > .contents{
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+}
+
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(1){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(2){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(3){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(4){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(5){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(6){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(7){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(8){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(9){
+    display: none;
+}
+
+main > .reading > .items > a > .grid-contents > .img{
+    height: 332px;
+}

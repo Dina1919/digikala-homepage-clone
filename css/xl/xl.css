@@ -1,0 +1,81 @@
+header > .menuPart1{
+    padding: 0 10px;
+}
+header > .menuPart2{
+    padding: 0 10px;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li > a{
+    padding: 0 8px;
+    font-size: 12px;
+}
+main > .slider1{
+    height: 300px;
+}
+main > .slider1 > .slider-xl{
+    display: block;
+}
+main > .container > .offers > .item{
+    width: 280px;
+    height: 210px;
+}
+main > .category > .categories > a{
+    width: 160px;
+}
+main > .offer2 > .images > .img{
+    width: 576px;
+    height: 230px;
+}
+main > .offer3 > .images > .img{
+    width: 576px;
+    height: 230px;
+}
+
+main > .reading > .title > h5{
+    font-size: 15px;
+}
+
+main > .reading > .title > a{
+    font-size: 12px;
+}
+
+main > .reading > .items > a{
+    width: 283px;
+}
+
+main > .reading > .items > a > .grid-contents{
+    width: 100%;
+}
+
+main > .reading > .items > a > .grid-contents > .img{
+    width:  100%;
+}
+
+main > .reading > .items > a > .grid-contents > .img > img{
+
+}
+
+/*---------------digi club----------------------*/
+
+main > .digiclub > .box >.right{
+    display: flex;
+    margin: 40px;
+}
+
+main > .digiclub > .box > .left{
+    height: 66px;
+    display: flex;
+    margin-right: 100px;
+    gap: 5px;
+}
+
+
+
+
+
+/*no display*/
+main > .slider1 > .slider-xxl{
+    display: none;
+}
+main > .amazing > .background > a > .right > .p{
+    display: none;
+}

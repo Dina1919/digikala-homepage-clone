@@ -1,0 +1,16 @@
+header > .menuPart2 > .menuSelf{
+    width: 80vw;
+}
+main > .amazing > .background > .left > #more{
+    right: 90%;
+}
+main > .amazing > .background > .left > #more{
+    right: 85%;
+}
+main > .container > .offers > .item{
+    width: 172px;
+    height: 129px;
+}
+main > .categorySlider .swiper-slide > a > label{
+    font-size: 11px;
+}

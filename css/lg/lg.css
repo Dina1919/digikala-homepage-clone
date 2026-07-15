@@ -1,0 +1,678 @@
+header > .banner{
+    height: 35px;
+}
+header .menuPart1{
+    justify-content: space-between;
+    border-bottom: 1px solid #e8e8e8;
+}
+header > .menuPart1 > .menuIcon{
+    width: 24px;
+    height: 24px;
+}
+header > .menuPart1 > .menuIcon > label{
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header > .menuPart1 > .menuIcon > label > button{
+    background-color: transparent;
+    border: none;
+}
+header > .menuPart1 > .faq{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header > .menuPart1 > .faq  > button{
+    background-color: transparent;
+    border: none;
+}
+header > .menuPart1 >:where(.faq, .menuIcon){
+    display: block;
+}
+header > .menuPart2{
+    height: 52px;
+    border-bottom: 1px solid #e8e8e8;
+
+}
+header > .menuPart2 > .search{
+    height: 100%;
+    width: 600px;
+    display: flex;
+    align-items: center;
+}
+header > .menuPart2 > .search > form{
+    width: 100%;
+    height: 44px;
+}
+header > .menuPart2 > .search > form > label{
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+header > .menuPart2 > .search > form > label > input{
+    width: 100%;
+    height: 100%;
+    background-color: #F0F0F1;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    padding-right: 50px;
+}
+header > .menuPart2 > .search > form > label > input::placeholder{
+    font-family: iranyekan, sans-serif;
+}
+header > .menuPart2 > .search > form > label > svg{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    fill: #9e9fb1;
+}
+header > .menuPart2 > .buttons{
+    margin-right: auto;
+    height: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 24px;
+}
+header > .menuPart2 > .buttons > a:first-child{
+    width: 135px;
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+header > .menuPart2 > .buttons > a:first-child >:where(span:last-child, span:nth-last-child(2)){
+    display: none;
+}
+header > .menuPart2 > .buttons > a:first-child > svg{
+    width: 24px;
+    height: 24px;
+}
+header > .menuPart2 > .buttons > a:last-child  {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+}
+header > .menuPart2 > .menuSelf{
+    background-color: white;
+    position: fixed;
+    width: 40%;
+    height: 100dvh;
+    top: 0;
+    right: -100%;
+    z-index: 999;
+    box-shadow: -4px 0 16px rgba(0,0,0,0.1);
+    overflow: auto;
+    transition: all 300ms linear;
+}
+header > .menuPart2 > .menuSelf > label{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    display: block;
+}
+header > .menuPart2 > .menuSelf > label > svg{
+    fill: red;
+}
+#openMenu:checked ~ header > .menuPart2 > .menuSelf{
+    right: 0;
+}
+#closeMenu:checked ~ header > .menuPart2 > .menuSelf{
+    right: -100%;
+}
+header > .menuPart2 > .menuSelf > .logo{
+    width: 100%;
+    height: 70px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+header > .menuPart2 > .menuSelf > nav{
+    width: 100%;
+    height: 100%;
+}
+header > .menuPart2 > .menuSelf > nav > ul{
+    width: 100%;
+    height: 100%;
+    flex-flow: column nowrap;
+    align-items: flex-start;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li{
+    width: 100%;
+    height: 50px;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li > a{
+    width: 100%;
+    height: 100%;
+    justify-content: flex-start;
+    padding: 0 20px;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:first-child{
+    order: 999;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:last-child{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:first-child > .subMenu{
+    display: block;
+    width:100%;
+    height: auto;
+    position: static;
+    box-shadow: none;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:first-child > .subMenu > nav {
+    overflow: visible;
+    height: auto;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:first-child > .subMenu > nav > ul > li > a{
+    width: 100%;
+    padding: 0 20px;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:first-child > .subMenu > nav > ul > li > a:hover{
+    background-color: revert;
+    color: #363636;
+}
+
+/*menu3*/
+header > .menuPart3{
+    display: block;
+    width: 100%;
+    height: 37px;
+}
+header > .menuPart3 > button{
+    padding: 0 12px;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+    border-bottom: 1px solid #e8e8e8;
+    font-family: iranyekan, sans-serif;
+}
+header > .menuPart3 > button > svg{
+    fill: #ffb800;
+}
+
+/*main*/
+main{
+    padding: 0;
+}
+.slider1{
+    height: 268px;
+    margin-top: 0;
+    border-radius: 0;
+}
+.slider1 > .swiper {
+    border-radius: 16px;
+}
+
+.slider1 > .swiper-slide {
+    border-radius: 16px;
+}
+.slider1 > .swiper-slide img{
+    border-radius: 0;
+}
+main > .slider1 > .slider-lg{
+    display: block;
+}
+main > .services{
+    height: auto;
+    flex-flow: row wrap;
+    row-gap: 20px;
+}
+main > .services > .item__service{
+    width: 25%;
+}
+main > .slider2 .swiper-slide{
+    flex-basis: 154px;
+}
+/*amazing*/
+main > .amazing{
+    height: 150px;
+}
+main > .amazing > .background{
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: start;
+    position: relative;
+}
+main > .amazing > .background > .right{
+    flex-basis: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+}
+main > .amazing > .background > .left{
+    flex-basis: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 50px;
+}
+main > .amazing > .background > .left a:first-child {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: space-between;
+}
+main > .amazing > .background > .left > #more{
+    display: flex;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    position: absolute;
+    right: 94%;
+}
+main > .amazing > .background > .left > #more > svg{
+    margin: 0 auto;
+}
+/*offers*/
+main > .container{
+    flex-flow: row wrap;
+    height: auto;
+}
+main > .container > .offers{
+    flex-flow: row wrap;
+    gap: 10px;
+    justify-content: center;
+}
+main > .container > .offers > .item{
+    width: 468px;
+    height: 351px;
+}
+
+
+
+main > .categorySlider{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+main > .categorySlider > .title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+}
+main > .categorySlider > .title > h3{
+    font-size: 18px;
+    color: #333333;
+}
+main > .categorySlider .swiper {
+    width: 100%;
+    height: auto;
+}
+
+main > .categorySlider .swiper-slide {
+    height: auto;
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+main > .categorySlider .swiper-slide > a{
+    text-decoration: none ;
+    color: black;
+    font-size: 12px;
+}
+main > .categorySlider .swiper-slide > a > .img{
+    width: 90px;
+    height: 90px;
+    display: flex;
+    flex-flow: column nowrap;
+}
+main > .categorySlider .swiper-slide > a > label{
+    font-size: 11px;
+}
+main > .categorySlider .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+main > .offer2 > .images > .img{
+    width: 468px;
+    height: 187px;
+}
+main > .offer3 > .images > .img{
+    width: 468px;
+    height: 187px;
+}
+/*------------- digiClub ------------------*/
+
+main > .box{
+    width: 100%;
+}
+
+main > .box > .digiPlus{
+    width: 100%;
+    height: 100%;
+    background-color: #941b80;
+    display: flex;
+    border-radius: 0;
+    flex-flow: column nowrap;
+}
+
+main > .box > .digiPlus > .right{
+    margin: 30px 30px;
+    height: 300px;
+}
+
+main > .box > .digiPlus > .left{
+    height: auto;
+    margin: 10px auto;
+    width: calc(100% - 25px);
+}
+
+main > .box > .digiPlus > .left > .contents{
+    grid-template-columns: repeat(4, 1fr);
+}
+
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(1){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(2){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(3){
+    display: none;
+}
+main > .box > .digiPlus > .left  > .contents > .content:nth-last-of-type(4){
+    display: none;
+}
+/*-------------offer2--------------*/
+main > .offer2{
+    padding-top: 40px;
+}
+
+main > .offer2 > .images {
+    width: 100%;
+    flex-flow: column nowrap;
+    height: auto;
+}
+main > .offer2 > .images > .img{
+    width: 100%;
+    height: auto;
+}
+main > .offer2 > .images > .img > a{
+    width: 100%;
+    flex-flow: column nowrap;
+}
+main > .offer2 > .images > .img > a > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*--------offer3----------------*/
+
+main > .offer3 > .images {
+    flex-flow: column nowrap;
+    height: auto;
+}
+main > .offer3 > .images > .img{
+    width: 100%;
+    height: auto;
+}
+main > .offer3 > .images > .img > a{
+    width: 100%;
+    flex-flow: column nowrap;
+}
+/*---------------digi club----------------------*/
+
+main > .digiclub {
+    width: 100%;
+    height: auto;
+    display: flex;
+    padding-bottom: 20px;
+    border-radius: 0;
+}
+
+main > .digiclub > .box{
+    flex-flow: column nowrap;
+    align-items: start;
+    height: auto;
+}
+
+main > .digiclub > .box >.right{
+    width: auto;
+    margin: 20px 10px;
+}
+
+main > .digiclub > .box > .left{
+    height: auto;
+    margin: 0 auto;
+}
+
+main > .digiclub > .box > .left > .contents{
+    width: 126px;
+    flex-flow: column nowrap;
+    height: auto;
+}
+
+main > .digiclub > .box > .left > .contents > .text{
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 10px;
+}
+
+main > .digiclub > .box > .left > .contents > .text > span{
+
+}
+
+main > .digiclub > .box > .left > .contents > .image{
+    width: 122px;
+    height: 62px;
+}
+
+main > .digiclub > .box > .left > .contents > .image > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*-----------slider6 ---------------*/
+
+.slider6 .swiper > .title {
+    width: auto;
+    display: flex;
+    padding-top: 15px;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.slider6 .swiper > .title > h3 {
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider6 .swiper > .title > span:last-child {
+    color: #00bfd6;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/*--------------- slider7 -------------------*/
+
+.slider7 .swiper > .title {
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+.slider7 .swiper > .title > h3 {
+    font-size: 18px;
+}
+
+/*----------------- reading --------------------*/
+main > .reading {
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    margin:  0 auto;
+}
+
+main > .reading > .title{
+    width: 100%;
+    margin: 0 auto;
+    padding: 16px 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main > .reading > .title > h5{
+    font-size: 16px;
+    font-weight: 700;
+}
+
+main > .reading > .title > a{
+    align-items: center;
+    justify-content: space-between;
+}
+
+main > .reading > .title > a > span{
+    color: #0fabc6;
+    font-size: 12px;
+}
+
+main > .reading > .items{
+    width: 100%;
+    display: flex;
+    flex-flow: column wrap;
+    margin: 0 auto;
+}
+
+main > .reading > .items > a{
+    width: calc(100% - 25px);
+    margin: 5px auto;
+    height: auto;
+    justify-content: space-around;
+}
+
+main > .reading > .items > a >.grid-contents{
+    width: 100%;
+    height: 100%;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+}
+
+main > .reading > .items > a > .grid-contents > .img{
+    width: 100%;
+    height: 592px;
+    border-radius: 8px 8px 0 0;
+}
+
+main > .reading > .items > a > .grid-contents > .img > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+main > .reading > .items > a > .grid-contents > .desc{
+    margin: 8px 0 12px;
+    padding: 0 16px;
+}
+
+main > .reading > .items > a > .grid-contents > .desc > p{
+    font-size: 12px;
+    padding: 0 0 10px;
+    line-height: 2;
+    color: #0c0c0c;
+}
+
+
+
+
+/*no display*/
+header > .menuPart1 > .search{
+    display: none;
+}
+header > .menuPart1 > .buttons{
+    display: none;
+}
+header > .menuPart2 > .city{
+    display: none;
+}
+main > .stories{
+    display: none;
+}
+main > .slider1 > .slider-lg{
+    display: none;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:first-child > .subMenu > nav > ul >li > .sub_subMenu{
+    display: none !important;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li:first-child > a > svg{
+    display: none;
+}
+header > .menuPart2 > .menuSelf > nav > ul > li > a::after{
+    display: none;
+}
+header > .menuPart2 >:where(.city){
+    display: none;
+}
+.slider2 :where(.swiper-button-prev, .swiper-button-next){
+    display: none;
+}
+main > .amazing > .background > .left > a > .more{
+    display: none;
+}
+main > .amazing > .background > .left > a > .img:nth-last-of-type(1){
+    display: none;
+}
+main > .amazing > .background > .left > a > .img:nth-last-of-type(2){
+    display: none;
+}
+main > .amazing > .background > .left > a > .img:nth-last-of-type(3){
+    display: none;
+}
+main > .amazing > .background > .left > a > .img:nth-last-of-type(4){
+    display: none;
+}
+main > .category{
+    display: none;
+}
+
+footer{
+    display: none;
+}
